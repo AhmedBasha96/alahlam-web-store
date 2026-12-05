@@ -4483,3 +4483,74 @@ strike {
   color: #ffffff !important;
   border-color: #10b981 !important;
 }
+
+
+/* ========================================================
+   Mobile Product Detail Modal & Order Button Fix (Full Visibility)
+   ======================================================== */
+.modal-drawer > *,
+.product-detail-drawer > * {
+  flex-shrink: 0 !important;
+}
+
+.modal-drawer,
+.cart-modal-container,
+.live-chat-modal-content {
+  max-height: 90dvh !important;
+  max-height: 90vh !important;
+  padding-bottom: max(32px, calc(env(safe-area-inset-bottom, 0px) + 24px)) !important;
+}
+
+.product-detail-drawer {
+  padding-bottom: 0 !important;
+}
+
+.detail-sticky-order-bar {
+  position: sticky !important;
+  bottom: 0 !important;
+  z-index: 25 !important;
+  background: var(--card-bg, #ffffff) !important;
+  margin: 14px -14px 0 -14px !important;
+  padding: 12px 14px max(34px, calc(env(safe-area-inset-bottom, 0px) + 26px)) 14px !important;
+  border-top: 1px solid rgba(148, 163, 184, 0.28) !important;
+  box-shadow: 0 -8px 24px rgba(15, 23, 42, 0.1) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 10px !important;
+  flex-shrink: 0 !important;
+}
+
+[data-theme="dark"] .detail-sticky-order-bar {
+  background: #1e293b !important;
+  border-top-color: #334155 !important;
+  box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.45) !important;
+}
+
+.detail-total-qty-row {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  gap: 10px !important;
+  flex-shrink: 0 !important;
+}
+
+.detail-add-order-btn {
+  width: 100% !important;
+  min-height: 50px !important;
+  height: auto !important;
+  padding: 12px 18px !important;
+  font-size: 0.95rem !important;
+  font-weight: 900 !important;
+  line-height: 1.35 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  border-radius: 16px !important;
+  flex-shrink: 0 !important;
+  white-space: nowrap !important;
+}
+
+.cart-body-content {
+  padding-bottom: max(36px, calc(env(safe-area-inset-bottom, 0px) + 28px)) !important;
+}
