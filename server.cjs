@@ -72,10 +72,13 @@ const server = http.createServer((req, res) => {
 
   const ext = path.extname(safePath).toLowerCase();
   const contentType = MIME_TYPES[ext] || 'application/octet-stream';
+  const isImage = ['.png', '.jpg', '.jpeg', '.svg', '.ico', '.webp'].includes(ext);
 
   res.writeHead(200, {
     'Content-Type': contentType,
-    'Cache-Control': 'no-cache, no-store, must-revalidate'
+    'Cache-Control': isImage
+      ? 'public, max-age=604800, stale-while-revalidate=86400'
+      : 'no-cache, no-store, must-revalidate'
   });
 
   fs.createReadStream(safePath).pipe(res);
