@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'alahlam-shell-v55';
+const SHELL_CACHE = 'alahlam-shell-v56';
 const IMAGE_CACHE = 'alahlam-images-v1';
 
 const SHELL_ASSETS = [
