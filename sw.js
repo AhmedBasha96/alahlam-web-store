@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'alahlam-shell-v48';
+const SHELL_CACHE = 'alahlam-shell-v49';
 const IMAGE_CACHE = 'alahlam-images-v1';
 
 const SHELL_ASSETS = [
@@ -95,4 +95,36 @@ self.addEventListener('fetch', (event) => {
         })
     );
   }
+});
+
+self.addEventListener('push', (event) => {
+  let payload = {};
+  try {
+    payload = event.data ? event.data.json() : {};
+  } catch (e) {
+    payload = { title: 'الأحلام للتوكيلات التجارية', body: event.data ? event.data.text() : '' };
+  }
+  const title = payload.title || 'الأحلام للتوكيلات التجارية';
+  const options = {
+    body: payload.body || '',
+    icon: payload.icon || '/logo.png',
+    badge: payload.badge || '/logo.png',
+    vibrate: [150, 60, 150],
+    dir: 'rtl',
+    lang: 'ar',
+    data: payload.data || {}
+  };
+  event.waitUntil(self.registration.showNotification(title, options));
+});
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  event.waitUntil(
+    clients.matchAll({ type: 'window', includeUncontrolled: true }).then((list) => {
+      for (const client of list) {
+        if ('focus' in client) return client.focus();
+      }
+      if (clients.openWindow) return clients.openWindow('/');
+    })
+  );
 });
