@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'alahlam-shell-v59';
+const SHELL_CACHE = 'alahlam-shell-v60';
 const IMAGE_CACHE = 'alahlam-images-v1';
 
 const SHELL_ASSETS = [
@@ -6,7 +6,8 @@ const SHELL_ASSETS = [
   '/index.html',
   '/manifest.json',
   '/logo.png',
-  '/pullToRefresh.js'
+  '/pullToRefresh.js',
+  '/sip-phone.js'
 ];
 
 self.addEventListener('install', (event) => {
