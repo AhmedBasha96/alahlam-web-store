@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'alahlam-shell-v62';
+const SHELL_CACHE = 'alahlam-shell-v63';
 const IMAGE_CACHE = 'alahlam-images-v1';
 
 const SHELL_ASSETS = [
@@ -8,7 +8,9 @@ const SHELL_ASSETS = [
   '/logo.png',
   '/pullToRefresh.js',
   '/sip-phone.js',
-  '/seasonal-theme.js'
+  '/seasonal-theme.js',
+  '/seasonal/ny2027-splash.jpg',
+  '/seasonal/ny2027-header.jpg'
 ];
 
 self.addEventListener('install', (event) => {
