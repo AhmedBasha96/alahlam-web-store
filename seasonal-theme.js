@@ -9,7 +9,8 @@
       defaultText: 'كل عام وأنتم بخير بمناسبة العام الجديد 2027 ✨ عروض خاصة للتجار',
       badgeLabel: '2027',
       headerBg: '/seasonal/ny2027-header.jpg',
-      splashBg: '/seasonal/ny2027-splash.jpg'
+      splashBg: '/seasonal/ny2027-splash-v2.jpg',
+      splashDesktopBg: '/seasonal/ny2027-splash-desktop.jpg'
     },
     ramadan: {
       className: 'theme-ramadan',
@@ -72,17 +73,18 @@
       'html.theme-new-year .brand-logo-text { background: linear-gradient(135deg, #ffffff 0%, #fde68a 100%) !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important; }',
       'html.theme-new-year .supermarket-cart-badge { background: linear-gradient(135deg, #fbbf24, #b91c1c) !important; color: #fff !important; border: 1.5px solid #fef08a !important; }',
 
-      /* === NEW YEAR 3D SPLASH SCREEN STAGE === */
+      /* === NEW YEAR 3D SPLASH SCREEN STAGE (MOBILE + FULLSCREEN DESKTOP) === */
       'html.theme-new-year .splash-screen-overlay { background: linear-gradient(180deg, #04251c 0%, #062b20 45%, #3d0912 100%) !important; padding: 0 !important; display: flex !important; align-items: center !important; justify-content: center !important; }',
       'html.theme-new-year .splash-screen-overlay:before, html.theme-new-year .splash-screen-overlay:after { display: none !important; }',
-      'html.theme-new-year .splash-content-box { position: relative !important; inset: auto !important; width: 100% !important; max-width: 460px !important; height: 100% !important; margin: 0 auto !important; background: url("' + resolveAssetUrl('/seasonal/ny2027-splash.jpg') + '") center bottom / contain no-repeat !important; border-radius: 0 !important; box-shadow: none !important; display: block !important; gap: 0 !important; animation: none !important; overflow: hidden !important; }',
+      'html.theme-new-year .splash-content-box { position: relative !important; inset: auto !important; width: 100vw !important; max-width: 100vw !important; height: 100vh !important; margin: 0 !important; background: url("' + resolveAssetUrl('/seasonal/ny2027-splash-v2.jpg') + '") center bottom / cover no-repeat !important; border-radius: 0 !important; box-shadow: none !important; display: block !important; gap: 0 !important; animation: none !important; overflow: hidden !important; }',
       /* Pure transparent company logo resting directly in the open golden spotlight (ZERO extra circle/ring!) */
-      'html.theme-new-year .splash-logo-container { position: absolute !important; left: 50% !important; top: 31% !important; transform: translate(-50%, -50%) !important; width: 52% !important; height: auto !important; aspect-ratio: 1 / 1 !important; max-width: 225px !important; padding: 0 !important; margin: 0 !important; border-radius: 0 !important; background: transparent !important; box-shadow: none !important; filter: drop-shadow(0 14px 28px rgba(0,0,0,0.65)) drop-shadow(0 0 24px rgba(251,191,36,0.28)) !important; z-index: 4 !important; }',
+      'html.theme-new-year .splash-logo-container { position: absolute !important; left: 50% !important; top: 30% !important; transform: translate(-50%, -50%) !important; width: 52% !important; height: auto !important; aspect-ratio: 1 / 1 !important; max-width: 225px !important; padding: 0 !important; margin: 0 !important; border-radius: 0 !important; background: transparent !important; box-shadow: none !important; filter: drop-shadow(0 14px 28px rgba(0,0,0,0.65)) drop-shadow(0 0 24px rgba(251,191,36,0.28)) !important; z-index: 4 !important; }',
       'html.theme-new-year .splash-logo-img { width: 100% !important; height: 100% !important; object-fit: contain !important; animation: none !important; }',
       'html.theme-new-year .splash-title { display: none !important; }',
-      'html.theme-new-year .splash-ribbon-badge { position: absolute !important; top: 49% !important; left: 50% !important; transform: translateX(-50%) !important; background: rgba(6, 40, 30, 0.72) !important; border: 1px solid rgba(253, 224, 71, 0.6) !important; color: #fef08a !important; font-size: 0.78rem !important; font-weight: 800 !important; padding: 4px 14px !important; border-radius: 999px !important; white-space: nowrap !important; backdrop-filter: blur(8px) !important; box-shadow: 0 6px 20px rgba(0,0,0,0.35) !important; z-index: 5 !important; }',
-      'html.theme-new-year .splash-loading-bar-container { position: absolute !important; bottom: 1.4% !important; left: 50% !important; transform: translateX(-50%) !important; width: 54% !important; z-index: 6 !important; background: rgba(0,0,0,0.5) !important; border: 1px solid rgba(251,191,36,0.45) !important; }',
+      'html.theme-new-year .splash-ribbon-badge { position: absolute !important; top: 48.5% !important; left: 50% !important; transform: translateX(-50%) !important; background: rgba(6, 40, 30, 0.72) !important; border: 1px solid rgba(253, 224, 71, 0.6) !important; color: #fef08a !important; font-size: 0.78rem !important; font-weight: 800 !important; padding: 4px 14px !important; border-radius: 999px !important; white-space: nowrap !important; backdrop-filter: blur(8px) !important; box-shadow: 0 6px 20px rgba(0,0,0,0.35) !important; z-index: 5 !important; }',
+      'html.theme-new-year .splash-loading-bar-container { position: absolute !important; bottom: 1.5% !important; left: 50% !important; transform: translateX(-50%) !important; width: 54% !important; max-width: 320px !important; z-index: 6 !important; background: rgba(0,0,0,0.5) !important; border: 1px solid rgba(251,191,36,0.45) !important; }',
       'html.theme-new-year .splash-loading-bar-fill { background: linear-gradient(90deg, #f59e0b, #fde047, #ffffff) !important; }',
+      '@media (min-width: 768px) { html.theme-new-year .splash-content-box { background: url("' + resolveAssetUrl('/seasonal/ny2027-splash-desktop.jpg') + '") center bottom / cover no-repeat !important; } html.theme-new-year .splash-logo-container { top: 27% !important; width: 230px !important; max-width: 240px !important; } html.theme-new-year .splash-ribbon-badge { top: 44.5% !important; font-size: 0.92rem !important; padding: 6px 20px !important; } }',
 
       /* === NEW YEAR LUXURY LOGIN ENTRANCE === */
       'html.theme-new-year .login-entrance-screen { background: linear-gradient(180deg, rgba(2,44,34,0.86), rgba(76,13,24,0.9)), url("' + resolveAssetUrl('/seasonal/ny2027-header.jpg') + '") center top / cover no-repeat !important; }',

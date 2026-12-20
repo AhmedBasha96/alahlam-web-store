@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'alahlam-shell-v65';
+const SHELL_CACHE = 'alahlam-shell-v66';
 const IMAGE_CACHE = 'alahlam-images-v1';
 
 const SHELL_ASSETS = [
@@ -9,7 +9,8 @@ const SHELL_ASSETS = [
   '/pullToRefresh.js',
   '/sip-phone.js',
   '/seasonal-theme.js',
-  '/seasonal/ny2027-splash.jpg',
+  '/seasonal/ny2027-splash-v2.jpg',
+  '/seasonal/ny2027-splash-desktop.jpg',
   '/seasonal/ny2027-header.jpg'
 ];
 
