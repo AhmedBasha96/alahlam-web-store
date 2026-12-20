@@ -73,24 +73,22 @@
       'html.theme-new-year .supermarket-cart-badge { background: linear-gradient(135deg, #fbbf24, #b91c1c) !important; color: #fff !important; border: 1.5px solid #fef08a !important; }',
 
       /* === NEW YEAR 3D SPLASH SCREEN STAGE === */
-      'html.theme-new-year .splash-screen-overlay { background: radial-gradient(circle at 50% 35%, #06382b 0%, #1c1018 55%, #2f0810 100%) !important; padding: 0 !important; }',
+      'html.theme-new-year .splash-screen-overlay { background: linear-gradient(180deg, #04251c 0%, #062b20 45%, #3d0912 100%) !important; padding: 0 !important; display: flex !important; align-items: center !important; justify-content: center !important; }',
       'html.theme-new-year .splash-screen-overlay:before, html.theme-new-year .splash-screen-overlay:after { display: none !important; }',
-      'html.theme-new-year .splash-content-box { position: relative !important; width: 100vw !important; max-width: 460px !important; height: 100vh !important; max-height: 100vh !important; background: url("' + resolveAssetUrl('/seasonal/ny2027-splash.jpg') + '") center center / cover no-repeat !important; border-radius: 0 !important; box-shadow: 0 0 80px rgba(0,0,0,0.75) !important; display: block !important; gap: 0 !important; animation: none !important; overflow: hidden !important; }',
-      /* Center the real company logo directly inside the 3D golden glowing halo of ny2027-splash.jpg */
-      'html.theme-new-year .splash-logo-container { position: absolute !important; left: 51.5% !important; top: 39.2% !important; transform: translate(-50%, -50%) !important; width: 53% !important; height: auto !important; aspect-ratio: 1 / 1 !important; max-width: none !important; padding: 8px !important; border-radius: 50% !important; background: radial-gradient(circle, rgba(255,255,255,0.97) 0%, rgba(254,249,195,0.9) 70%, rgba(251,191,36,0) 100%) !important; box-shadow: 0 0 36px rgba(251,191,36,0.4) !important; filter: none !important; z-index: 4 !important; }',
-      'html.theme-new-year .splash-logo-img { width: 100% !important; height: 100% !important; object-fit: contain !important; }',
-      /* Elegant metallic gold title neatly in the upper fireworks sky band (zero overlap on halo or Santa!) */
-      'html.theme-new-year .splash-title { position: absolute !important; top: 4.5% !important; left: 50% !important; transform: translateX(-50%) !important; width: 90% !important; text-align: center !important; font-size: clamp(1.7rem, 7vw, 2.35rem) !important; margin: 0 !important; white-space: nowrap !important; color: #fde68a !important; background: linear-gradient(180deg, #ffffff 0%, #fde68a 55%, #f59e0b 100%) !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important; filter: drop-shadow(0 4px 14px rgba(0,0,0,0.85)) !important; z-index: 5 !important; }',
-      'html.theme-new-year .splash-ribbon-badge { position: absolute !important; top: 12.2% !important; left: 50% !important; transform: translateX(-50%) !important; background: rgba(6, 40, 30, 0.78) !important; border: 1px solid rgba(253, 224, 71, 0.65) !important; color: #fef08a !important; font-size: 0.76rem !important; font-weight: 800 !important; padding: 4px 14px !important; border-radius: 999px !important; white-space: nowrap !important; backdrop-filter: blur(8px) !important; z-index: 5 !important; }',
-      'html.theme-new-year .splash-loading-bar-container { position: absolute !important; bottom: 1.6% !important; left: 50% !important; transform: translateX(-50%) !important; width: 54% !important; z-index: 6 !important; background: rgba(0,0,0,0.5) !important; border: 1px solid rgba(251,191,36,0.45) !important; }',
+      'html.theme-new-year .splash-content-box { position: relative !important; inset: auto !important; width: 100% !important; max-width: 460px !important; height: 100% !important; margin: 0 auto !important; background: url("' + resolveAssetUrl('/seasonal/ny2027-splash.jpg') + '") center bottom / contain no-repeat !important; border-radius: 0 !important; box-shadow: none !important; display: block !important; gap: 0 !important; animation: none !important; overflow: hidden !important; }',
+      /* Pure transparent company logo resting directly in the open golden spotlight (ZERO extra circle/ring!) */
+      'html.theme-new-year .splash-logo-container { position: absolute !important; left: 50% !important; top: 31% !important; transform: translate(-50%, -50%) !important; width: 52% !important; height: auto !important; aspect-ratio: 1 / 1 !important; max-width: 225px !important; padding: 0 !important; margin: 0 !important; border-radius: 0 !important; background: transparent !important; box-shadow: none !important; filter: drop-shadow(0 14px 28px rgba(0,0,0,0.65)) drop-shadow(0 0 24px rgba(251,191,36,0.28)) !important; z-index: 4 !important; }',
+      'html.theme-new-year .splash-logo-img { width: 100% !important; height: 100% !important; object-fit: contain !important; animation: none !important; }',
+      'html.theme-new-year .splash-title { display: none !important; }',
+      'html.theme-new-year .splash-ribbon-badge { position: absolute !important; top: 49% !important; left: 50% !important; transform: translateX(-50%) !important; background: rgba(6, 40, 30, 0.72) !important; border: 1px solid rgba(253, 224, 71, 0.6) !important; color: #fef08a !important; font-size: 0.78rem !important; font-weight: 800 !important; padding: 4px 14px !important; border-radius: 999px !important; white-space: nowrap !important; backdrop-filter: blur(8px) !important; box-shadow: 0 6px 20px rgba(0,0,0,0.35) !important; z-index: 5 !important; }',
+      'html.theme-new-year .splash-loading-bar-container { position: absolute !important; bottom: 1.4% !important; left: 50% !important; transform: translateX(-50%) !important; width: 54% !important; z-index: 6 !important; background: rgba(0,0,0,0.5) !important; border: 1px solid rgba(251,191,36,0.45) !important; }',
       'html.theme-new-year .splash-loading-bar-fill { background: linear-gradient(90deg, #f59e0b, #fde047, #ffffff) !important; }',
 
       /* === NEW YEAR LUXURY LOGIN ENTRANCE === */
       'html.theme-new-year .login-entrance-screen { background: linear-gradient(180deg, rgba(2,44,34,0.86), rgba(76,13,24,0.9)), url("' + resolveAssetUrl('/seasonal/ny2027-header.jpg') + '") center top / cover no-repeat !important; }',
-      'html.theme-new-year .login-entrance-card { border: 1.5px solid rgba(251, 191, 36, 0.48) !important; box-shadow: 0 24px 60px rgba(0,0,0,0.55) !important; }',
-      'html.theme-new-year .entrance-official-logo-box { position: relative !important; width: 130px !important; height: 130px !important; border-radius: 50% !important; padding: 12px !important; background: radial-gradient(circle, #ffffff 65%, #fef3c7 100%) !important; border: 2.5px solid #f59e0b !important; box-shadow: 0 10px 28px rgba(245, 158, 11, 0.32) !important; }',
-      '.ny-ent-santa-medallion { position: absolute; bottom: -10px; left: -22px; width: 58px; height: 58px; border-radius: 50%; border: 2.5px solid #fde047; box-shadow: 0 8px 18px rgba(0,0,0,0.42); background-image: url("' + resolveAssetUrl('/seasonal/ny2027-splash.jpg') + '"); background-size: 320%; background-position: 17% 69%; background-repeat: no-repeat; pointer-events: none; z-index: 6; }',
-      '.ny-ent-2027-tag { position: absolute; bottom: -6px; right: -18px; background: linear-gradient(135deg, #991b1b 0%, #dc2626 100%); color: #fde047; border: 1.5px solid #fde047; padding: 2px 11px; border-radius: 999px; font-size: 0.82rem; font-weight: 900; letter-spacing: 0.8px; box-shadow: 0 6px 14px rgba(0,0,0,0.35); animation: alahlamGoldPulse 2.8s ease-in-out infinite; pointer-events: none; z-index: 7; }',
+      'html.theme-new-year .login-entrance-card { border: 1.5px solid rgba(251, 191, 36, 0.45) !important; box-shadow: 0 24px 60px rgba(0,0,0,0.55) !important; }',
+      'html.theme-new-year .entrance-official-logo-box { position: relative !important; width: 132px !important; height: 132px !important; margin-bottom: 16px !important; background: transparent !important; border: none !important; box-shadow: none !important; padding: 0 !important; filter: drop-shadow(0 8px 18px rgba(0,0,0,0.18)) !important; }',
+      '.ny-ent-2027-tag { position: absolute; bottom: -12px; left: 50%; transform: translateX(-50%); background: linear-gradient(135deg, #991b1b 0%, #dc2626 100%); color: #fde047; border: 1.5px solid #fde047; padding: 2px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 900; letter-spacing: 0.8px; box-shadow: 0 6px 14px rgba(0,0,0,0.3); white-space: nowrap; pointer-events: none; z-index: 7; }',
       '.ny-ent-festive-bar { display: inline-flex; align-items: center; justify-content: center; gap: 6px; margin-top: 8px; padding: 5px 14px; border-radius: 999px; font-size: 0.74rem; font-weight: 800; color: #fef3c7; background: linear-gradient(90deg, #064e3b, #7f1d1d); border: 1px solid rgba(251,191,36,0.55); box-shadow: 0 4px 12px rgba(127,29,29,0.25); }',
 
       /* RAMADAN THEME */
@@ -163,20 +161,14 @@
       splashRibbon.textContent = '✨ للتوكيلات التجارية • عام سعيد 2027 ✨';
     }
 
-    // Login Entrance subtle 3D Santa Medallion + 2027 tag + Luxury bar
+    // Login Entrance clean 2027 tag + Luxury bar (no circular avatar overlay)
     var entLogo = document.querySelector('.entrance-official-logo-box');
     if (entLogo) {
-      if (!entLogo.querySelector('[data-ny-santa-med]')) {
-        var med = document.createElement('div');
-        med.className = 'ny-seasonal-inject ny-ent-santa-medallion';
-        med.setAttribute('data-ny-santa-med', '1');
-        entLogo.appendChild(med);
-      }
       if (!entLogo.querySelector('[data-ny-yr-ent]')) {
         var yr = document.createElement('div');
         yr.className = 'ny-seasonal-inject ny-ent-2027-tag';
         yr.setAttribute('data-ny-yr-ent', '1');
-        yr.textContent = '2027';
+        yr.textContent = '2027 ✨';
         entLogo.appendChild(yr);
       }
     }
